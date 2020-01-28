@@ -39,3 +39,7 @@ last 5 lines of merged file
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP%201/documentation/Screen%20Shot%202020-01-27%20at%2010.53.52%20PM.png)
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP%201/documentation/Screen%20Shot%202020-01-27%20at%2010.54.03%20PM.png)
+
+### Merged file of first 5 lines and last 5 lines of (merged file of shakespeare and word list files)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP%201/documentation/Screen%20Shot%202020-01-27%20at%2011.08.51%20PM.png)
