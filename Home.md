@@ -6,5 +6,5 @@ Cloudera started as a hybrid open-source Apache Hadoop distribution, CDH(Clouder
 
 ### Cloudera Setup file
 
-https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP%201/documentation/Screen%20Shot%202020-01-27%20at%2010.27.37%20PM.png
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP%201/documentation/Screen%20Shot%202020-01-27%20at%2010.27.37%20PM.png)
 
