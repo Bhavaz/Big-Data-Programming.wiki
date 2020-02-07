@@ -46,4 +46,6 @@ Words with start with A output
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Hue%20Starts%20with%20a%20OP.png)
 
+Displaying Prime numbers (Bonus)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Screen%20Shot%202020-02-07%20at%201.02.30%20AM.png)
