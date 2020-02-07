@@ -12,6 +12,8 @@ Open Eclipse--> Click on New--> Java Project--> Name the project--> click finish
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/starts%20with%20a%20code.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Screen%20Shot%202020-02-07%20at%201.07.10%20AM.png)
+
 3.Then we need to export the jar files from Eclipse to local and we need to copy the relevant text input files to HDFS
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Screen%20Shot%202020-02-04%20at%204.58.24%20PM.png)
@@ -22,6 +24,10 @@ Open Eclipse--> Click on New--> Java Project--> Name the project--> click finish
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Screen%20Shot%202020-02-04%20at%204.59.12%20PM.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Screen%20Shot%202020-02-07%20at%2012.58.19%20AM.png)
+
+
+
 4.After successful execution of map and reduce jobs, output files are created in the relevant directories in HDFS.
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Input%20text.png)
@@ -31,6 +37,10 @@ Open Eclipse--> Click on New--> Java Project--> Name the project--> click finish
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/mapreduce%20exec%201.png)
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/starts%20with%20a%20exec.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Screen%20Shot%202020-02-07%20at%2012.59.11%20AM.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP2/Documentation/Screen%20Shot%202020-02-07%20at%2012.59.30%20AM.png)
 
 5.Viewing the input and output files in the HUE file browser
 
