@@ -4,13 +4,25 @@ Hive is a data-warehousing system to store structured data on HDFS and provides 
 
 1. Create a table by name petrol and load data into the table.
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/Create%20table%20petrol.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/load%20data%20into%20petrol.png)
+
 1.1. Running the query to retrieve the total amount of petrol in volume sold by total every distributor.
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/1.1.png)
 
 1.2. Running the query to retrieve the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually.
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/1.2.png)
+
 1.3. Running a query to retrieve 10 distributor names who sold petrol in the least amount.
 
-1.4. Running the query to List all distributors who have this difference, along with the year and the difference which they have in that year.
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/1.3.png)
+
+1.4. Running the query to List all distributors who have this difference, along with the year and the difference which they have in that year.(own query)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/1.4.png)
 
 2. Create a table by the name olympic and load data into the table.
 
