@@ -72,6 +72,8 @@ Hive is a data-warehousing system to store structured data on HDFS and provides 
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/3.4.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/3.4.2.png)
+
 Bonus. 
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/ICP4/Bonus.png)
