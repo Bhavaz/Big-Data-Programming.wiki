@@ -50,7 +50,7 @@ Here in the search, we're using the ID field as the search factor. The search re
 
 
 
-Now we're using films dataset, we're uploading the document into Solr.
+Now we're using books dataset, we're uploading the document into Solr.
 
 
 We are performing a simple search on the films dataset. Searching for a keyword "Park Avenue".
