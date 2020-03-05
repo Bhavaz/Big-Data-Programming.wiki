@@ -6,11 +6,38 @@ Solr runs on the Lucene and we run the query inside the Solr and upload the docu
 
 
 
-2.Upload the data in the Apache Solr:
+Upload the data in the Apache Solr:
 
 
 
 Once we upload the document into Solr, then we can run queries on the documents like searching for different words.
+
+We are performing a simple search on the films dataset. Searching for a keyword "Park Avenue".
+
+
+We're performing a range query on films dataset. This time instead of using the number range, we're using the word range.
+
+
+Wildcard Searches:
+Solr’s standard query parser supports single and multiple character wildcard searches within single terms. Wildcard characters can be applied to single terms, but not to search phrases.
+
+Here we're searching for Ada*ion, the output result will be the films with the names matching the starting and ending letters in the search query.
+
+
+
+Wildcard Search using single letter search:
+In wildcard search using single letter search, we will be using '?' in the search where the search string te?t would match both test and text.
+
+
+
+Wildcard Search using multiple characters search:
+In wildcard search using multiple characters search, we will be using '' in the search where the search: tes would match test, testing, and tester.
+
+
+
+2.Now we're using books dataset, we're uploading the document into Solr.
+
+
 
 
 Performing Boolean NOT query on the books dataset, which requires that the following term not to be present.
@@ -47,30 +74,3 @@ Range Searches:
 A range search specifies a range of values for a field (a range with an upper bound and a lower bound). The query matches documents whose values for the specified field or fields fall within the range. Range queries can be inclusive or exclusive of the upper and lower bounds. Sorting is done lexicographically, except on numeric fields.
 
 Here in the search, we're using the ID field as the search factor. The search retrieves the movies having the ID from 0380014300 TO 0553573403.
-
-
-
-Now we're using books dataset, we're uploading the document into Solr.
-
-
-We are performing a simple search on the films dataset. Searching for a keyword "Park Avenue".
-
-
-We're performing a range query on films dataset. This time instead of using the number range, we're using the word range.
-
-
-Wildcard Searches:
-Solr’s standard query parser supports single and multiple character wildcard searches within single terms. Wildcard characters can be applied to single terms, but not to search phrases.
-
-Here we're searching for Ada*ion, the output result will be the films with the names matching the starting and ending letters in the search query.
-
-
-
-Wildcard Search using single letter search:
-In wildcard search using single letter search, we will be using '?' in the search where the search string te?t would match both test and text.
-
-
-
-Wildcard Search using multiple characters search:
-In wildcard search using multiple characters search, we will be using '' in the search where the search: tes would match test, testing, and tester.
-
