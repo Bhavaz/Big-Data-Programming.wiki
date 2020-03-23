@@ -224,63 +224,62 @@ Query1: Basic Search
 
 In the query we are searching for a keyword "Batman", the output displayed will the row containing the keyword or superhero name Batman.
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY1.png)
 
 Query2: NestedQuery: Boolean +
 
 In this query, we are using the boolean operator +, which requires both the terms in the search query to be present in the file.
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY2.png)
 
 Query3: NestedQuery: Boolean AND
 
 Requires both terms on either side of the Boolean operator to be present for a match.
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY3.png)
 
 Query4: NestedQuery: Boolean OR
 
 Requires that either term (or both terms) be present for a match.
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY4.png)
 
 Query5: NestedQuery: Boolean NOT
 
 Requires that either term (or both terms) be present for a match.
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY5.png)
 
 Query6: NestedQuery: ConstantScoreBoost with ^
 
 Constant score queries are created with <query_clause>^=, which sets the entire clause to the specified score for any documents matching that clause. This is desirable when you only care about matches for a particular clause and don’t want other relevancy factors such as term frequency (the number of times the term appears in the field) or inverse document frequency (a measure across the whole index for how rare a term is in a field).
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY6.png)
 
 Query7: Fuzzy Search
 
 Solr’s standard query parser supports fuzzy searches based on the Damerau-Levenshtein Distance or Edit Distance algorithm. Fuzzy searches discover terms that are similar to a specified term without necessarily being an exact match. To perform a fuzzy search, use the tilde ~ symbol at the end of a single-word term. For example, to search for a term similar in spelling to "roam," use the fuzzy search
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY7.0.png)
 
-
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY7.1.png)
 
 Query8: Proximity Search
 
 A proximity search looks for terms that are within a specific distance from one another.
 
-
-
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY8.png)
 
 Query9: WildCardMultipleCharacter
 
 The wildcard search: tes* would match test, testing, and tester. You can also use wildcard characters in the middle of a term. For example, te*t would match test and text. *est would match pest and test.
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY9.png)
 
 Query10: NumberRangeQuery
 
 A range search specifies a range of values for a field (a range with an upper bound and a lower bound). The query matches documents whose values for the specified field or fields fall within the range. Range queries can be inclusive or exclusive of the upper and lower bounds. Sorting is done lexicographically, except on numeric fields.
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/QUERIES/Solr-QUERY10.png)
 
 ***Contribution for Solr: BHAVAZ AKULA***
