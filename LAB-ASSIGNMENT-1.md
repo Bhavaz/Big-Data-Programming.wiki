@@ -29,6 +29,7 @@ E -> B C D
 ### Step -2) Splitting phase : 
 split all friends as (a c)(a d)(a e) (a b) so on as shown in below image:
 
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/splitting.PNG)
 
 ### Step-3) Map Phase: 
