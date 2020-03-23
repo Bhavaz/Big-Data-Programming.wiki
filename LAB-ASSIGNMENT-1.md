@@ -2,15 +2,35 @@
 
 ### Team Members and Collaboration:
 
-* **AHAMED RAZIUDDIN** --
+* **AHAMED RAZIUDDIN** --MapReduce algorithm to find facebook mutual friends list.
 * **DINESH KUSAM** -- MapReduce algorithm to perform analysis on Youtube dataset (Task 2).
 * **BHAVAZ AKULA** --
 * **ALEX ACSENVIL** --
 
 This is the lab exercise for Big Data Programming course. There are 3 tasks in this lab to be executed.
 
-Task 1: Implementing a MapReduce algorithm to find mutual friends on Facebook.
+### Task 1: Implementing a MapReduce algorithm to find mutual friends on Facebook.
 For this task, we are taking an adjacency matrix as input. At the initial stage, we are taking a list of person's and their friends list. The friend's list is sent to the record reader and map stage sorts out the friends of two persons at an instance using the principle of one to many in the alphabetical order. In the map output, the two friends are taken as a key and their mutual friends are retrieved as a value pair. Once the map phase is successfully completed, then in the sorting phase the friends are sorted in the alphabetical order. The output is displayed as an adjacency matrix or the list of friends and their mutual friends in the alphabetical order.
+### Introduction:
+
+This lab assignment is for understanding Hadoop map reduce and implementing map reduce algorithms to find the mutual friends in Facebook.
+
+### Objective
+Implementing the MapReduce algorithm for finding mutual friends in Facebook. Running the MapReduce algorithms on apache Hadoop.
+### Approach:
+Step-1) Take the input as 
+A -> B C D
+B -> A C D E
+C -> A B D E
+D -> A B C E
+E -> B C D
+ 
+Step -2) Splitting phase : split all friends as (a c)
+(a d)
+(a e) 
+(a b) so on as shown in below image:
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/splitting.PNG)
+
 
 Diagrammatic representation of the MapReduce algorithm implemented and its stages.
 
