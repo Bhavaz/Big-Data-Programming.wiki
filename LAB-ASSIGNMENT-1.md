@@ -1,8 +1,8 @@
 # Title: Big Data Programming Lab Assignment#1
 
 ### Team Members and Collaboration:
-
-* **AHAMED RAZIUDDIN** --MapReduce algorithm to find facebook mutual friends list.
+Group Id: 2
+* **AHAMED RAZIUDDIN(15)** --MapReduce algorithm to find facebook mutual friends list(TASK-1).
 * **DINESH KUSAM** -- MapReduce algorithm to perform analysis on Youtube dataset (Task 2).
 * **BHAVAZ AKULA** -- HIVE and SOLR use-cases (Task 3)
 * **ALEX ACSENVIL** --
@@ -13,7 +13,7 @@ This is the lab exercise for Big Data Programming course. There are 3 tasks in t
 For this task, we are taking an adjacency matrix as input. At the initial stage, we are taking a list of person's and their friends list. The friend's list is sent to the record reader and map stage sorts out the friends of two persons at an instance using the principle of one to many in the alphabetical order. In the map output, the two friends are taken as a key and their mutual friends are retrieved as a value pair. Once the map phase is successfully completed, then in the sorting phase the friends are sorted in the alphabetical order. The output is displayed as an adjacency matrix or the list of friends and their mutual friends in the alphabetical order.
 ### Introduction:
 
-This lab assignment is for understanding Hadoop map reduce and implementing map reduce algorithms to find the mutual friends in Facebook.
+This lab assignment is for understanding Hadoop map-reduce and implementing map-reduce algorithms to find mutual friends on Facebook.
 
 ### Objective
 Implementing the MapReduce algorithm for finding mutual friends in Facebook. Running the MapReduce algorithms on apache Hadoop.
@@ -56,11 +56,11 @@ iv)	for all kvarray[1] as nextkey  if nextkey >0 we add it to previous key and s
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mapclass.PNG)
 ### Reducer:
 i)	Create a reducer class and group data based on the key values
-(A,B) or (B,C) and their list of friends ,and then finally reduce  to
+(A,B) or (B,C) and their list of friends,and then finally reduce to
 find the mutual friends of (A,B).
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/reduceclass.PNG)
 ### main class:
-Main takes input from mentioned input file  and produces the output, which also  acts as a driver to set mapper and reducer classes. Mapper gets input from main and reducer sends output to main and then main sends to given  output file.
+The Main takes input from the mentioned input file and produces the output, which also acts as a driver to set mapper and reducer classes. Mapper gets input from main and reducer sends output to main and then main sends to a given  output file.
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mainmethod.PNG)
 
 
@@ -87,11 +87,11 @@ We are using a jar file and feeding it to Hadoop:
 
 **Task Objective:**
 
-Implement MapReducealgorithm to perform Youtube data set analysis. Using the Youtube dataset, conduct some research and draw conclusions such as what are the top 10 rated videos on YouTube, which have posted the most videos.
+Implement MapReduce algorithm to perform Youtube data set analysis. Using the Youtube dataset, conduct some research and draw conclusions such as what are the top 10 rated videos on YouTube, which have posted the most videos.
 
 ### Problem set 1
 
-Find out what are the top 5 categories with maximum number of videos uploaded.
+Find out what are the top 5 categories with the maximum number of videos uploaded.
 
 ### Problem set 2
 
