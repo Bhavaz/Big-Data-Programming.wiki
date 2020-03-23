@@ -80,7 +80,7 @@ We are using a jar file and feeding it to Hadoop:
 ##  Output visualization in hue:
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/output.PNG
 
---Contributions for Task1: AHAMED RAZIUDDIN---
+### --Contributions for Task1: AHAMED RAZIUDDIN---
 
 
 ### Task2: MapReduce algorithm to perform analysis on Youtube dataset.
