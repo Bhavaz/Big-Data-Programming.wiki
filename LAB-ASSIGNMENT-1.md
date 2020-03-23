@@ -3,7 +3,7 @@
 ### Team Members and Collaboration:
 
 * **AHAMED RAZIUDDIN** --
-* **DINESH KUSAM** -- MapReduce Youtube Usecase (Task 2)
+* **DINESH KUSAM** -- MapReducealgorithm to perform analysis on Youtube dataset (Task 2).
 * **BHAVAZ AKULA** --
 * **ALEX ACSENVIL** --
 
@@ -27,7 +27,7 @@ Output file:
 Contributions for Task1: AHAMED RAZIUDDIN
 
 
-### Task2: MapReduce Youtube Usecase
+### Task2: MapReduce algorithm to perform analysis on Youtube dataset.
 
 **Task Objective:**
 
