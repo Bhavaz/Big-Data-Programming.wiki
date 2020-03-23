@@ -44,7 +44,9 @@ Find the top 10 rated videos on youtube.
 The directories and data has been saved in hadoop as follows:
 
 [cloudera@quickstart ~]$ hadoop fs -mkdir Lab1
+
 [cloudera@quickstart ~]$ hadoop fs -mkdir Lab1/input
+
 [cloudera@quickstart ~]$ hadoop fs -put /home/cloudera/youtubedata.txt Lab1/input/
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/Directories_and_inputs.png)
