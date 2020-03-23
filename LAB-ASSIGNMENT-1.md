@@ -138,13 +138,17 @@ Task3: HIVE Usecase.
 
 For this task, we have chosen the Super Heroes Dataset which was provided. There are two CSV files in the dataset directory. We have created two tables by name heroinfo and heropowers table and joining them.
 
-Creating table heropowers:
+Creating  Database:
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/TABLES/Hive%20Database%20Lab1.png)
 
+Creating table heropowers and heroinfo and Loading the data into the table:
 
-Loading the data into the table:
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/TABLES/heroinfo%20creation%20and%20uploading.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/TABLES/heropowers%20table.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/TABLES/load%20data%20into%20heropowers.png)
 
 Query1: Select
 
