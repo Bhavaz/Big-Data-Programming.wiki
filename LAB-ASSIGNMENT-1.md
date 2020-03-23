@@ -1,11 +1,11 @@
 # Title: Big Data Programming Lab Assignment#1
 
-TEAM 3 :>
+### Team Members and Collaboration:
 
-AHAMED RAZIUDDIN
-DINESH KUSAM
-BHAVAZ AKULA
-ALEX ACSENVIL
+**AHAMED RAZIUDDIN** --
+**DINESH KUSAM** -- MapReduce Youtube Usecase
+**BHAVAZ AKULA** --
+**ALEX ACSENVIL** --
 
 This is the lab exercise for Big Data Programming course. There are 3 tasks in this lab to be executed.
 
@@ -26,23 +26,10 @@ Output file:
 
 Contributions for Task1: AHAMED RAZIUDDIN
 
-Task2: Counting and Summing
-In this task, we are giving two text files as input. We are creating the separate java files for Map, Counting and Decrease. We are exporting a jar file into the local and putting the two input files into HDFS. Then we are feeding the jar to Hadoop. For this task, we have implemented the algorithm similar to the word count frequency, we are taking the input from the multiple files and writing the output into the multiple files. MapReduce job gives two output files which contain a list of the words and their frequency or count.
 
-Logic: Task2:
+### Task2: MapReduce Youtube Usecase
 
-
-Images:
-
-
-
-
-
-
-
-Contribution for task2: DINESH KUSAM
-
-### Task Objective:
+**Task Objective:**
 
 Implement MapReducealgorithm to perform Youtube data set analysis. Using the Youtube dataset, conduct some research and draw conclusions such as what are the top 10 rated videos on YouTube, which have posted the most videos.
 
@@ -121,6 +108,9 @@ The jar file was complied with in eclipse after all the coding was done and used
 ### Output:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/Output_2.png)
+
+
+**Contribution for Task2: DINESH KUSAM**
 
 Task3: HIVE Usecase.
 
