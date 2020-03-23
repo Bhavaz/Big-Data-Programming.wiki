@@ -15,8 +15,9 @@ For this task, we are taking an adjacency matrix as input. At the initial stage,
 
 This lab assignment is for understanding Hadoop map-reduce and implementing map-reduce algorithms to find mutual friends on Facebook.
 
-### Objective
+### Task Objective
 Implementing the MapReduce algorithm for finding mutual friends in Facebook. Running the MapReduce algorithms on apache Hadoop.
+
 ## Approach:
 ### Step-1) 
 Takes the input as 
@@ -55,7 +56,7 @@ Finally, we get the mutual friends list from reducer class as shown below:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/outputimage.PNG)
 
-## Workflow:
+## Workflow and code snippets:
 ### Mapper:
 i)	Create a mapper  class,
 ii)	Read the input from main  and split the lines of input with delimiter “=>” and save into string array kvArray[].
