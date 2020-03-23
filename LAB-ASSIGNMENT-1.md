@@ -154,51 +154,53 @@ Query1: select gender,race,eye_color, count(*) from heroinfo group by gender, ra
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/Hive-QUERY1.png)
 
-Output: 
+Query2: select publisher,name, concat(race,eye_color,hair_color) from heroinfo;
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/Hive-QUERY2.png)
+
+Query3: select race,gender,max(height) from heroinfo where height>0 and gender <> '' group by race, gender;
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY3.0.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY3.1.png)
+
+Query4: select publisher,upper(race),substr(alignment,0,1) alignment,count(*) from heroinfo group by publisher, race, alignment;
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY4.0.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY4.1.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY4.2.png)
+
+Query5: select publisher, race,concat(max(weight),'H') from heroinfo where publisher<>'' group by publisher, race
+union all
+select publisher, race,concat(min(weight),'L') from heroinfo where publisher<> '' group by publisher, race;
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY5.0.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY5.1.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY5.2.png)
+
+Query6: select upper(race) race,substr(lower(gender),0,1) gender,avg(weight) from heroinfo group by race, gender;
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY6.0.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY6.1.png)
+
+Query7: select(h.name) name, h.gender,h.race,h.publisher from heroinfo h join heropowers s on h.name=s.hero_names where agility = false and durability = false;
+
+Query8: select name, publisher,hair_color from heroinfo where lower(publisher) like 'nbc%';
 
 
 
-Query2:
+Query9: select publisher, alignment,count(*) from heroinfo where publisher<> '' group by publisher,alignment;
 
 
 
-Query3:
+Query10: select hero_names from heropowers where Speed_Force = true and Time_Travel= true and Super_Speed = true;
 
-
-
-Query4:
-
-
-
-Output:
-
-
-
-Query5:
-
-
-
-Query6:
-
-
-
-
-
-Query7:
-
-
-
-Query8:
-
-
-
-Query9:
-
-
-
-Query10:
-
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY10.png)
 
 Task3: Solr
 
