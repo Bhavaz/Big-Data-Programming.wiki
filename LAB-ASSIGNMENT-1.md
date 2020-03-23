@@ -64,17 +64,21 @@ Main takes input from mentioned input file  and produces the output, which also 
 
 Diagrammatic representation of the MapReduce algorithm implemented and its stages.
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/FLOWMAPRED.png)
 
-
+### execution:
+creating dir in hdfs
+moving input file to  dir in hdfs.
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/inputtocloudera.PNG)
 We are using a jar file and feeding it to Hadoop:
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/runningprogram.PNG)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/runningprogram-1.PNG)
 
 
+##  Output visualization in hue:
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/output.PNG
 
-Output file:
-
-
-
-Contributions for Task1: AHAMED RAZIUDDIN
+--Contributions for Task1: AHAMED RAZIUDDIN---
 
 
 ### Task2: MapReduce algorithm to perform analysis on Youtube dataset.
