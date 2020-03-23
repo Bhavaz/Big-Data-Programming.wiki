@@ -206,17 +206,19 @@ Task3: Solr
 
 For this task, we have chosen heroes_information.csv from the same superhero dataset. Here we have created a collection by name superheroes2 and edited the schema and added the dynamic fields which are required.
 
-Creating a Solr superheroes2 collection:
+Creating a Solr collection:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/SETTING%20UP%20SOLR/1.create%20tmp.png)
 
 Editing the schema and adding the dynamic fields:
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/SETTING%20UP%20SOLR/2.schemaXML.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/SETTING%20UP%20SOLR/3.instancedir.png)
 
 Uploading the document on Apache Solr cluster:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/SOLR/SETTING%20UP%20SOLR/4.uploading%20csv.png)
 
 Query1: Basic Search
 
