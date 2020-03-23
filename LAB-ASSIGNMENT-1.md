@@ -60,6 +60,8 @@ The directories and data has been saved in hadoop as follows:
 [cloudera@quickstart ~]$ hadoop fs -mkdir Lab1/input
 [cloudera@quickstart ~]$ hadoop fs -put /home/cloudera/youtubedata.txt Lab1/input/
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/Directories_and_inputs.png)
+
 ### Approach:
 
 **Problem set 1:**
@@ -74,13 +76,23 @@ The reducer's first operation was counting the videos with the same label. Upon 
 
 The addToArrayList method has been used to manage the addition of data to a list and to retain the priority: after all categories have been reduced, the cleanup method is called to write the resulting list to the output:
 
+**Code Snippets:**
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem1_code1.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem1_code2.png)
+
 The jar file was complied with in eclipse after all the coding was done and used in the cloudera terminal with:
 
 [cloudera@quickstart ~]$ hadoop jar /home/cloudera/question2.jar problem1 Lab1/input/youtubedata.txt output
 
+**Execution:**
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/execution_1.png)
+
 ### Output:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/output_1.png)
 
 **Problem set 2**
 
@@ -92,13 +104,23 @@ A dynamic array was used in the reducer class to keep the key / value pairing of
 
 Until all of the videos have been reduced to a top 10 list, the cleanup method is run and the top 10 list created is written to the output.
 
+**Code Snippets:**
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem2_code1.png)
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem2_code2.png)
+
 The jar file was complied with in eclipse after all the coding was done and used in the cloudera terminal with:
 
 [cloudera@quickstart ~]$ hadoop jar /home/cloudera/question2.jar problem2 Lab1/input/youtubedata.txt Lab1/output2
 
+**Execution:**
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/execution_2.png)
+
 ### Output:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/Output_2.png)
 
 Task3: HIVE Usecase.
 
