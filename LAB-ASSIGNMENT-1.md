@@ -50,10 +50,9 @@ Reducing the grouped friends into mutual friends as shown below.
 
 
 ### Output:
-
-
-
 Finally, we get the mutual friends list from reducer class as shown below:
+
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/outputimage.PNG)
 
 ## Workflow:
@@ -72,7 +71,7 @@ find the mutual friends of (A,B).
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/
 master/LAB1/DOCUMENTATION/TASK1/reduceclass.PNG)
 ### main class:
-The Main takes input from the mentioned input file and produces the output, which also acts as a driver to set mapper and reducer classes. Mapper gets input from main and reducer sends output to main and then main sends to a given  output file.
+The Main takes input from the mentioned input file and produces the output, which also acts as a driver to set mapper and reducer classes. Mapper gets input from main and reducer sends output to main and then main sends to a given output file.
 
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mainmethod.PNG)
@@ -85,15 +84,17 @@ Diagrammatic representation of the MapReduce algorithm implemented and its stage
 ### execution:
 creating dir in hdfs
 moving input file to  dir in hdfs.
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/inputtocloudera.PNG)
 We are using a jar file and feeding it to Hadoop:
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/runningprogram.PNG)
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/runningprogram-1.PNG)
 
 
 ##  Output visualization in hue:
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/output.PNG
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/output.PNG)
 
 ### --Contributions for Task1: AHAMED RAZIUDDIN---
 
