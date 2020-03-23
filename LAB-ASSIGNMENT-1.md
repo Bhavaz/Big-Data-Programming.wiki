@@ -19,7 +19,7 @@ This lab assignment is for understanding Hadoop map reduce and implementing map 
 Implementing the MapReduce algorithm for finding mutual friends in Facebook. Running the MapReduce algorithms on apache Hadoop.
 ## Approach:
 ### Step-1) 
-Take the input as 
+Takes the input as 
 A -> B C D
 B -> A C D E
 C -> A B D E
@@ -28,7 +28,9 @@ E -> B C D
  
 ### Step -2) Splitting phase : 
 split all friends as (a c)(a d)(a e) (a b) so on as shown in below image:
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/splitting.PNG)
+
 ### Step-3) Map Phase: 
 Grouping the friends based on the mutual pair key with all their corresponding friend as
  i) (a c), b
