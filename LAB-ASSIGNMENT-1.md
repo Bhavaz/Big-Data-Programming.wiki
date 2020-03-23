@@ -42,6 +42,64 @@ Images:
 
 Contribution for task2: DINESH KUSAM
 
+### Task Objective:
+
+Implement MapReducealgorithm to perform Youtube data set analysis. Using the Youtube dataset, conduct some research and draw conclusions such as what are the top 10 rated videos on YouTube, which have posted the most videos.
+
+### Problem set 1
+
+Find out what are the top 5 categories with maximum number of videos uploaded.
+
+### Problem set 2
+
+Find the top 10 rated videos on youtube.
+
+The directories and data has been saved in hadoop as follows:
+
+[cloudera@quickstart ~]$ hadoop fs -mkdir Lab1
+[cloudera@quickstart ~]$ hadoop fs -mkdir Lab1/input
+[cloudera@quickstart ~]$ hadoop fs -put /home/cloudera/youtubedata.txt Lab1/input/
+
+### Approach:
+
+**Problem set 1:**
+
+You can find the source code for that set of issues here. The goal for this dataset is to map the categories in the mapping stage to each video, then reduce them to a number of videos in each category in the reduced stage and maintain a list of the top 5 categories with the most videos.
+
+The mapping stage is relatively straight forward with mapping the category of each video as a key to the value of a video count of 1. The problem is that the dataset has been demarcated and some of the data is incomplete and has no values beyond a video description. They were filtered out for these videos by writing only those with the correct details with the code below:
+
+The next challenge was to lower the categories into a video count and place them in the top 5 list of categories if they already had more than the categories in the list. To maintain the list, the reducer class required a dynamic array to store the list of category and count pairs:
+
+The reducer's first operation was counting the videos with the same label. Upon completion of the count, the category and count were either added to the list in order to addToArrayList method if the list was less than 5 categories, or if the last item in the list had a lower count in which case the last item was removed and the current category was placed in the correct place:
+
+The addToArrayList method has been used to manage the addition of data to a list and to retain the priority: after all categories have been reduced, the cleanup method is called to write the resulting list to the output:
+
+The jar file was complied with in eclipse after all the coding was done and used in the cloudera terminal with:
+
+[cloudera@quickstart ~]$ hadoop jar /home/cloudera/question2.jar problem1 Lab1/input/youtubedata.txt output
+
+### Output:
+
+
+
+**Problem set 2**
+
+The obstacles to this set of problems were somewhat similar to those of the first set of problems. A list of the top 10 videos with the highest rating was created by the mapper required to associate the rating with the video ID and the reducer.
+
+In the mapping stage, all that needed to be done was to divide each row into video data and split each data entry by tab, then move to the reducer through the key / value pair. The video ID was passed to the reducer as the key, and rating as the interest. Any row that was not passed to the reducer without a rating:
+
+A dynamic array was used in the reducer class to keep the key / value pairing of the video ID and ranking of the top 10 videos in order to. Items were added in the same way as with the system as defined in problem set 1. The reduction challenge is simply to get the rating from the score for each video and then add it to the top 10 list if the list includes fewer than 10 videos or add the video to the list if it has a higher rating than the lowest rating while also eliminating the lowest rating and adding the video in the correct position.
+
+Until all of the videos have been reduced to a top 10 list, the cleanup method is run and the top 10 list created is written to the output.
+
+The jar file was complied with in eclipse after all the coding was done and used in the cloudera terminal with:
+
+[cloudera@quickstart ~]$ hadoop jar /home/cloudera/question2.jar problem2 Lab1/input/youtubedata.txt Lab1/output2
+
+### Output:
+
+
+
 Task3: HIVE Usecase.
 
 For this task, we have chosen the Super Heroes Dataset which was provided. There are two CSV files in the dataset directory. We have created two tables by name heroinfo and heropowers table and joining them.
