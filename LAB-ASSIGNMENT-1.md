@@ -43,6 +43,23 @@ Output:
 Finally, we get the mutual friends list from reducer class as shown below:
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/outputimage.PNG)
 
+## Workflow:
+### Mapper:
+i)	Create a mapper  class,
+ii)	Read the input from main  and split the lines of input with delimiter “=>” and save into string array kvArray[].
+iii)	If length >0 ,kyArray[0] is taken as key and kyarray[1] as value, we split at tabspace and store as key  in kyarray[1]
+iv)	for all kvarray[1] as nextkey  if nextkey >0 we add it to previous key and save as outputkey into outtext and values as outval as (A B)..
+               and finally Both outtext as keys and outval as values 
+                              we write it to context and read by reducer class.
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mapclass.PNG)
+### Reducer:
+i)	Create a reducer class and group data based on the key values
+(A,B) or (B,C) and their list of friends ,and then finally reduce  to
+find the mutual friends of (A,B).
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/reduceclass.PNG)
+### main class:
+Main takes input from mentioned input file  and produces the output, which also  acts as a driver to set mapper and reducer classes. Mapper gets input from main and reducer sends output to main and then main sends to given  output file.
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mainmethod.PNG)
 
 
 Diagrammatic representation of the MapReduce algorithm implemented and its stages.
