@@ -50,6 +50,9 @@ Reducing the grouped friends into mutual friends as shown below.
 
 
 ### Output:
+
+
+
 Finally, we get the mutual friends list from reducer class as shown below:
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/outputimage.PNG)
 
@@ -89,6 +92,7 @@ We are using a jar file and feeding it to Hadoop:
 
 
 ##  Output visualization in hue:
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/output.PNG
 
 ### --Contributions for Task1: AHAMED RAZIUDDIN---
