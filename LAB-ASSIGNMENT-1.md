@@ -49,7 +49,7 @@ The directories and data has been saved in hadoop as follows:
 
 [cloudera@quickstart ~]$ hadoop fs -put /home/cloudera/youtubedata.txt Lab1/input/
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/Directories_and_inputs.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/Directories_and_inputs.png)
 
 ### Approach:
 
@@ -67,9 +67,9 @@ The addToArrayList method has been used to manage the addition of data to a list
 
 **Code Snippets:**
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem1_code1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/problem1_code1.png)
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem1_code2.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/problem1_code2.png)
 
 The jar file was complied with in eclipse after all the coding was done and used in the cloudera terminal with:
 
@@ -77,11 +77,11 @@ The jar file was complied with in eclipse after all the coding was done and used
 
 **Execution:**
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/execution_1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/execution_1.png)
 
 ### Output:
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/output_1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/output_1.png)
 
 **Problem set 2**
 
@@ -95,9 +95,9 @@ Until all of the videos have been reduced to a top 10 list, the cleanup method i
 
 **Code Snippets:**
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem2_code1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/problem2_code1.png)
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/problem2_code2.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/problem2_code2.png)
 
 The jar file was complied with in eclipse after all the coding was done and used in the cloudera terminal with:
 
@@ -105,11 +105,11 @@ The jar file was complied with in eclipse after all the coding was done and used
 
 **Execution:**
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/execution_2.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/execution_2.png)
 
 ### Output:
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/Output_2.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK2/Output_2.png)
 
 
 **Contribution for Task2: DINESH KUSAM**
