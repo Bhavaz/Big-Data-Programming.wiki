@@ -2,10 +2,10 @@
 
 ### Team Members and Collaboration:
 
-**AHAMED RAZIUDDIN** --
-**DINESH KUSAM** -- MapReduce Youtube Usecase
-**BHAVAZ AKULA** --
-**ALEX ACSENVIL** --
+* **AHAMED RAZIUDDIN** --
+* **DINESH KUSAM** -- MapReduce Youtube Usecase
+* **BHAVAZ AKULA** --
+* **ALEX ACSENVIL** --
 
 This is the lab exercise for Big Data Programming course. There are 3 tasks in this lab to be executed.
 
