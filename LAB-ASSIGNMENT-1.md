@@ -150,11 +150,11 @@ Creating table heropowers and heroinfo and Loading the data into the table:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/TABLES/load%20data%20into%20heropowers.png)
 
-Query1: Select
+Query1: select gender,race,eye_color, count(*) from heroinfo group by gender, race, eye_color order by race;
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/Hive-QUERY1.png)
 
-
-Output:
+Output: 
 
 
 
