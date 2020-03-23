@@ -37,6 +37,8 @@ Grouping the friends based on the mutual pair key with all their corresponding f
  i) (a c), b
 ii) (a d), b
 iii) (a b), c and so on as shown below image:
+
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mapping.PNG)
 
 ### Step-4)Reduce phase : 
