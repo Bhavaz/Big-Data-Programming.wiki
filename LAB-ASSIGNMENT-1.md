@@ -3,7 +3,7 @@
 ### Team Members and Collaboration:
 
 * **AHAMED RAZIUDDIN** --
-* **DINESH KUSAM** -- MapReduce Youtube Usecase
+* **DINESH KUSAM** -- MapReduce Youtube Usecase (Task 2)
 * **BHAVAZ AKULA** --
 * **ALEX ACSENVIL** --
 
