@@ -43,8 +43,13 @@ iii) (a b), c and so on as shown below image:
 
 ### Step-4)Reduce phase : 
 Reducing the grouped friends into mutual friends as shown below.
+
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/reducing.PNG)
-Output:
+
+
+
+### Output:
 Finally, we get the mutual friends list from reducer class as shown below:
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/outputimage.PNG)
 
@@ -61,9 +66,12 @@ iv)	for all kvarray[1] as nextkey  if nextkey >0 we add it to previous key and s
 i)	Create a reducer class and group data based on the key values
 (A,B) or (B,C) and their list of friends,and then finally reduce to
 find the mutual friends of (A,B).
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/reduceclass.PNG)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/
+master/LAB1/DOCUMENTATION/TASK1/reduceclass.PNG)
 ### main class:
 The Main takes input from the mentioned input file and produces the output, which also acts as a driver to set mapper and reducer classes. Mapper gets input from main and reducer sends output to main and then main sends to a given  output file.
+
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mainmethod.PNG)
 
 
