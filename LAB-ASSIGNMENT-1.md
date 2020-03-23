@@ -97,6 +97,10 @@ We are using a jar file and feeding it to Hadoop:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/output.PNG)
 
+### Conclusion:
+Hadoop map-reduce groups, maps and reduces into  the mutual friends list, very efficiently when the list of friends is given, MapReduce algorithm is very  efficient, accurate and fast
+
+
 ### --Contributions for Task1: AHAMED RAZIUDDIN---
 
 
