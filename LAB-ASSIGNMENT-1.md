@@ -4,7 +4,7 @@
 
 * **AHAMED RAZIUDDIN** --MapReduce algorithm to find facebook mutual friends list.
 * **DINESH KUSAM** -- MapReduce algorithm to perform analysis on Youtube dataset (Task 2).
-* **BHAVAZ AKULA** --
+* **BHAVAZ AKULA** -- HIVE and SOLR use-cases (Task 3)
 * **ALEX ACSENVIL** --
 
 This is the lab exercise for Big Data Programming course. There are 3 tasks in this lab to be executed.
