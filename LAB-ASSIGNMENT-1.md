@@ -279,5 +279,4 @@ Query10: NumberRangeQuery
 A range search specifies a range of values for a field (a range with an upper bound and a lower bound). The query matches documents whose values for the specified field or fields fall within the range. Range queries can be inclusive or exclusive of the upper and lower bounds. Sorting is done lexicographically, except on numeric fields.
 
 
-
-Contribution for Solr: BHAVAZ AKULA
+***Contribution for Solr: BHAVAZ AKULA
