@@ -247,13 +247,15 @@ Query6: select upper(race) race,substr(lower(gender),0,1) gender,avg(weight) fro
 
 Query7: select(h.name) name, h.gender,h.race,h.publisher from heroinfo h join heropowers s on h.name=s.hero_names where agility = false and durability = false;
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY7.png)
+
 Query8: select name, publisher,hair_color from heroinfo where lower(publisher) like 'nbc%';
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY8.png)
 
 Query9: select publisher, alignment,count(*) from heroinfo where publisher<> '' group by publisher,alignment;
 
-
+https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY9.png
 
 Query10: select hero_names from heropowers where Speed_Force = true and Time_Travel= true and Super_Speed = true;
 
