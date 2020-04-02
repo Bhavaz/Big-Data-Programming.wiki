@@ -255,7 +255,7 @@ Query8: select name, publisher,hair_color from heroinfo where lower(publisher) l
 
 Query9: select publisher, alignment,count(*) from heroinfo where publisher<> '' group by publisher,alignment;
 
-https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY9.png
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK3/HIVE/QUERIES/HIVE-QUERY9.png)
 
 Query10: select hero_names from heropowers where Speed_Force = true and Time_Travel= true and Super_Speed = true;
 
