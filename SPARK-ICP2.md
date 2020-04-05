@@ -31,7 +31,7 @@ Write a MapReduce program to perform Merge Sort Algorithm.
 # Aim :
 Write a program to perform Depth First Search Algorithm.
 # Procedure :
-* We define a function DFS is defined with several parameters - starting vertex as well as the entire graph.
+* We define a function DFS with several parameters - starting vertex as well as the entire graph.
 * DFS0 is defined with elements of each list as well a visited list containing the vertices that are already visited.
 * Result varies depending upon the starting vertex. For this program I gave the vertex '3' as starting vertex.
  
