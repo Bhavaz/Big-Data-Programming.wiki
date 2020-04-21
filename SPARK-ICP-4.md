@@ -54,4 +54,4 @@ Then, any lines typed in the terminal running the netcat server will be counted 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP4/DOCUMENTATION/bonus/bonus%20op.png)
 
 References :
-https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
+https://spark.apache.org/docs/2.4.5/streaming-programming-guide.html
