@@ -21,108 +21,81 @@ Import the dataset
 Import the dataset as a csv file and create data frames directly on import, then create graph out of the data frame created
 
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 Concatenate chunks into list & convert to DataFrame
 I performed concatenation of two columns named 'lat','lan' from the Stations dataframe.
 
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Remove duplicates
 The 'distinct' command is used to check for any duplicate values in the dataframes.
 
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Name Columns, Output DataFrame, Create vertices
   
 Show some vertices
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Show some edges
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Vertex in-Degree
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Vertex out-Degree
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Apply the motif findings
 The motif findings is nothing but finding the sub-graphs which can be traversed in either ways. Here, the pattern which is considered is 'a to b' and 'b to a'.
 
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Bonus
 Vertex degree
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 What are the most common destinations in the dataset from location to location
 This is being done using the groupby function and set the limit to 10 inorder to display the top 10 common destinations.
 
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
 This is being implemented using the join operation.
 
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 Output :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 Save graphs generated to a file
 The graphs that are generated for both the vertices and the edges are to be stored in a seperate vertices and edges folder.
 
 Input :
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 
 Output :
-
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
-Task5: Create vertices.
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
-Here we are creating vertices and edges. Vertices takes the default column 'id'. We are aliasing name as id and creating vertices. For edges we are taking Start Station as source and End Station as destination.
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
-
-Task6: Show Vertices.
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
-
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
-Task7: Show Edges.
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
-Here we are showing edges, which contains source and destination.
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
-
-Task8: Vertex inDegree
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
-
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
-Task9: Vertex outDegree
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
-
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
-Task10: Apply the motif findings
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
-Build more complex relationships involving edges and vertices using motifs. The following cell finds the pairs of vertices with edges in both directions between them. The result is a DataFrame, in which the column names are motif keys.
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/1.4%20op.png)
