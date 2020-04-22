@@ -26,15 +26,15 @@ Concatenate chunks into list & convert to DataFrame
 I performed concatenation of two columns named 'lat','lan' from the Stations dataframe.
 
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.2.png)
 
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.2%20op.png)
 Remove duplicates
 The 'distinct' command is used to check for any duplicate values in the dataframes.
 
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
 
 Output :
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
@@ -42,60 +42,60 @@ Name Columns, Output DataFrame, Create vertices
   
 Show some vertices
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4.png)
 
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.4%20op.png)
 Show some edges
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.5.png)
 
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.5%20op.png)
 Vertex in-Degree
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.6.png)
 
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.6%20op.png)
 Vertex out-Degree
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.7.png)
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.7%20op.png)
 Apply the motif findings
 The motif findings is nothing but finding the sub-graphs which can be traversed in either ways. Here, the pattern which is considered is 'a to b' and 'b to a'.
 
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.8.png)
 
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.8%20op.png)
 Bonus
 Vertex degree
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/b%201.png)
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/b%201%20op.png)
 What are the most common destinations in the dataset from location to location
 This is being done using the groupby function and set the limit to 10 inorder to display the top 10 common destinations.
 
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/b%202.png)
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/b%202%20op.png)
 What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
 This is being implemented using the join operation.
 
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/1.3.png)
 Output :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/1.3%20op.png)
 Save graphs generated to a file
 The graphs that are generated for both the vertices and the edges are to be stored in a seperate vertices and edges folder.
 
 Input :
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/1.4.png)
 
 Output :
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/BONUS/1.4%20op.png)
