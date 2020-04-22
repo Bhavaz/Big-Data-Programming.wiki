@@ -4,21 +4,21 @@ GraphFramesrepresent graphs: vertices (e.g., users) and edges (e.g., relationshi
 GraphFramesare based uponSpark DataFrames
 GraphXare based upon RDDs
 Task1: Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created and concatenate chunks of data.
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.1.png)
 We are importing trip dataset and creating a Spark Dataframe named tripdf.
 Registering dataframe into a temporary table, so that we can perform SQL queries on the dataframe.
 We are concatenating the two columns "Start Station" and "End Station"
 
 
 Task2: Remove Duplicates
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.2.png)
 We are performing this using the distinct(), to remove duplicates from the dataframe.
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.2%20op.png)
 
 Task3: Name columns
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3.png)
 Here we are naming the columns
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.3%20op.png)
 
 Task4: Output dataframe:
 
