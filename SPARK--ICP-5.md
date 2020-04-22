@@ -30,6 +30,7 @@ Input :
 
 Output :
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP5/DOCUMENTATION/TASK1/1.2%20op.png)
+
 Remove duplicates
 The 'distinct' command is used to check for any duplicate values in the dataframes.
 
