@@ -14,12 +14,11 @@ Part 2
 Aim :
 Create a Spark DataFrame using one of datasetsandtry to use all different StructType.
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task2/2%20.dataframes.png)
+
 built.sbt
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task2/1%20.sbt%20build.png)
-
-
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task2/2%20.dataframes.png)
 
 Perform 10 intuitive questions in Dataset, and Perform any 5 queries in Spark RDD’s and Spark Data Frames.
 Input :
