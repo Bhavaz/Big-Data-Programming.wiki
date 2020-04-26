@@ -71,9 +71,9 @@ Input :
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/3.%20TwitterStreaming.png)
 
-![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/4.%20TwitterStreaming%20op.png)
-
 Output :
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/4.%20TwitterStreaming%20op.png)
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/5.%20Twitter-wc-op1.png)
 
