@@ -64,10 +64,12 @@ Finally, we get the mutual friends list from reducer class as shown below:
  
 Part 2
 
- Aim :
+Aim :
 
-Create a Spark DataFrame using one of the datasets and try to use all different StructType.
+DATASET : [https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv](https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv)
+* This WorldCupMatches share data used in this example is free for use by the public on the website linked above.
 
+* Create a Spark DataFrame using one of the datasets and try to use all different StructType.
 * StructType objects define the schema of Spark DataFrames. 
 * StructType objects contain a list of StructField objects that define the name, type, and nullable flag for each column in a DataFrame. 
 * StructType columns are a great way to eliminate order dependencies from Spark code.
@@ -127,7 +129,14 @@ Spark Streaming : Perform Word-Count on Twitter Streaming Data using Spark.
 
 
 1. Here we are creating a Twitter developer account to get authorize the twitter data.
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/Twiiter%20Account.png)
+
 2. On successful account creating we will receive Access token, access secret, consumer key and consumer secret key to authorize the Twitter data.
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/twitter%20API%20key.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/Twitter%20Secret%20keys.png)
+
 3. In the spark part we are creating a Streaming Context to stream the twitter data.
 4. Writing the logic for word count.
 5. Mentioning the awaitTermination function, so that the user can terminate the streaming word count process whenever required
@@ -176,12 +185,10 @@ Output:
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/op3.png)
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/op4.png)
 
-B) As we could see in the output the word "fat" has highest probability of 17.059, which means author used that word with more frequency.
-  
+B) As we could see in the output "Franklin - Developer" has highest probability of 1.015, which means that organization is repeated more number of times in the csv file. 
+
 References :
 
 https://stackoverflow.com/questions/52563151/pyspark-finding-friend-recommendations-for-users-based-on-mutual-friends
-
 https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-scala.html#basic-graph-and-dataframe-queries
-
 https://www.toptal.com/apache/apache-spark-streaming-twitter
