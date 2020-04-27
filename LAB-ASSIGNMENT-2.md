@@ -1,5 +1,6 @@
 Team 2
 Name : Bhavaz Akula                                               Class ID : 3
+Name: Ahamed Raziuddin                                            class ID : 15
 
 Apache Spark is an open-source distributed general-purpose cluster-computing framework. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance. Originally developed at the University of California, Berkeley's AMPLab, the Spark codebase was later donated to the Apache Software Foundation, which has maintained it since.
 
@@ -7,24 +8,65 @@ Part 1 : Finding Facebook common(mutual) friends.
 
 Importing the required packages.
 Creating a function to map friends to the users
-Removing the friends from the list, who are non mutual in the list.
+Removing the friends from the list, who are non-mutual in the list.
 Sorting the list and storing it to a variable
 Feeding the input of text file with contents user and his friends.
 Splitting the line into profile and his friends.
 
-Aim :
+# Aim: Implement the MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark. 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task-1/process.PNG)
+## Installations:
+PyCharm IDE would be required and need to be installed from Jetbrains  Community.
+Pyspark installation would be required.
+## Introduction:
+PySpark is the Python API written in python to support Apache Spark. Apache Spark is a distributed framework that can handle Big Data analysis.
+# Approach:
+### Step-1) 
+Takes the input as 
+A -> B C D
+B -> A C D E
+C -> A B D E
+D -> A B C E
+E -> B C D
+ 
+### Step -2) Splitting phase : 
+split all friends as (a c)(a d)(a e) (a b) so on as shown in below image:
 
-Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
 
-Input :
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/splitting.PNG)
 
-Output :
+### Step-3) Map Phase: 
+Grouping the friends based on the mutual pair key with all their corresponding friend as
+ i) (a c), b
+ii) (a d), b
+iii) (a b), c and so on as shown below image:
+
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/mapping.PNG)
+
+### Step-4)Reduce phase : 
+Reducing the grouped friends into mutual friends as shown below.
+
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/reducing.PNG)
+### sample Output:
+Finally, we get the mutual friends list from reducer class as shown below:
+
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB1/DOCUMENTATION/TASK1/outputimage.PNG)
+#  Input : Real data: facebook_combined.txt:
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task-1/realdataset.PNG)
+# Program:
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task-1/code-1.PNG)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task-1/code-2.PNG)
+# Output:
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task-1/code-2.PNG)
  
 Part 2
 
-Aim :
+ Aim :
 
-Create a Spark DataFrame using one of datasetsandtry to use all different StructType.
+Create a Spark DataFrame using one of the datasets and try to use all different StructType.
 
 * StructType objects define the schema of Spark DataFrames. 
 * StructType objects contain a list of StructField objects that define the name, type, and nullable flag for each column in a DataFrame. 
