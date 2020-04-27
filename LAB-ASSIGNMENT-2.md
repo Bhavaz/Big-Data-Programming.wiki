@@ -151,10 +151,16 @@ Task4: Spark Graphx Graph processing is an important aspect of analysis that app
 
 Some business use cases include looking at central people in social networks (identifying who is most popular in a group of friends), ranking the importance of papers in bibliographic networks (which papers are most referenced), and of course ranking web pages.
 
-This Bay Area bike share data used in this example is free for use by the public on the website linked above. The way you’re going to orient your analysis is by making every vertex a station and each trip an edge connecting two stations. This creates a directed graph.
+DATASET LINK : https://www.kaggle.com/stkbailey/nashville-meetup
 
-Here we are creating a spark dataframe by importing 'wordgame_20170721.csv' dataset.
+This Nashville-meetup share data used in this example is free for use by the public on the website linked above. The way you’re going to orient your analysis is by making every vertex a station and each trip an edge connecting two stations. This creates a directed graph.
+
+Here we are creating a spark dataframes by importing 'group-edges.csv' and 'meta-groups.csv' dataset.
+
+
+
 Creating edges and vertices from the dataframe.
+
 Creating a graph of edges and vertices. Page Rank Algorithm: PageRank is a link analysis algorithm and it assigns a numerical weighting to each element of a hyperlinked set of documents, such as the World Wide Web, with the purpose of "measuring" its relative importance within the set. The algorithm may be applied to any collection of entities with reciprocal quotations and references. The numerical weight that it assigns to any given element E is referred to as the PageRank of E and denoted by {\displaystyle PR(E).} PR(E).
 A PageRank results from a mathematical algorithm based on the webgraph, created by all World Wide Web pages as nodes and hyperlinks as edges.
 
