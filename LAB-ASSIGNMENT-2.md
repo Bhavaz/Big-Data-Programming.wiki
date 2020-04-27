@@ -159,17 +159,22 @@ Here we are creating a spark dataframes by importing 'group-edges.csv' and 'meta
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/Pagerank1.png)
 
-Creating edges and vertices from the dataframe.
+Creating edges and vertices from the dataframe.Creating a graphs of edges and vertices. 
 
-Creating a graphs of edges and vertices. Page Rank Algorithm: PageRank is a link analysis algorithm and it assigns a numerical weighting to each element of a hyperlinked set of documents, such as the World Wide Web, with the purpose of "measuring" its relative importance within the set. The algorithm may be applied to any collection of entities with reciprocal quotations and references. The numerical weight that it assigns to any given element E is referred to as the PageRank of E and denoted by {\displaystyle PR(E).} PR(E).
+Page Rank Algorithm: PageRank is a link analysis algorithm and it assigns a numerical weighting to each element of a hyperlinked set of documents, such as the World Wide Web, with the purpose of "measuring" its relative importance within the set. The algorithm may be applied to any collection of entities with reciprocal quotations and references. The numerical weight that it assigns to any given element E is referred to as the PageRank of E and denoted by {\displaystyle PR(E).} PR(E).
 A PageRank results from a mathematical algorithm based on the webgraph, created by all World Wide Web pages as nodes and hyperlinks as edges.
 
 Here we are performing page rank on 'id', which retrieves the ids and their ranks(probability among all the ids).
 For each iteration the Probability is updated.
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/Pagerank2.png)
+
 Output:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/op1.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/op2.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/op3.png)
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task4/op4.png)
 
 B) As we could see in the output the word "fat" has highest probability of 17.059, which means author used that word with more frequency.
   
