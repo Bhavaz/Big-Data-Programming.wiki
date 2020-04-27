@@ -1,10 +1,16 @@
-Team 2
-Name : Bhavaz Akula                                               Class ID : 3
-Name: Ahamed Raziuddin (Task-1)                                           class ID: 15
+# Team 2
+
+Name : Bhavaz Akula     (Task-2,3)                                          Class ID : 3
+
+Name : Ahamed Raziuddin (Task-1)                                            Class ID : 15
+
+Name : Dinesh Kusam     (Task-4)                                            Class ID : 9
+
+Name : Alex Acesnveil   (Task-3 logic)                                      Class ID : 2  
 
 Apache Spark is an open-source distributed general-purpose cluster-computing framework. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance. Originally developed at the University of California, Berkeley's AMPLab, the Spark codebase was later donated to the Apache Software Foundation, which has maintained it since.
 
-Part 1: Finding Facebook's common(mutual) friends.
+# Part 1: Finding Facebook's common(mutual) friends.
 
 Importing the required packages.
 Creating a function to map friends to the users
@@ -62,14 +68,15 @@ Finally, we get the mutual friends list from reducer class as shown below:
 # Output:
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task-1/code-2.PNG)
  
-Part 2
+# Part 2
 
-Aim :
+Aim : Create a Spark DataFrame using one of the datasets and try to use all different StructType.
 
-DATASET : [https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv](https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv)
+DATASET : [https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv]
+
+(https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv)
+
 * This WorldCupMatches share data used in this example is free for use by the public on the website linked above.
-
-* Create a Spark DataFrame using one of the datasets and try to use all different StructType.
 * StructType objects define the schema of Spark DataFrames. 
 * StructType objects contain a list of StructField objects that define the name, type, and nullable flag for each column in a DataFrame. 
 * StructType columns are a great way to eliminate order dependencies from Spark code.
@@ -85,6 +92,7 @@ Input :
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task2/3.%20ten%20queries1.png)
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task2/4.ten%20queries2.png)
+
 RDD -
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task2/5.%205%20rdd%20and%20df.png)
@@ -119,14 +127,13 @@ Output :
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task2/op12.png)
          
-Part 3
-Aim :
-Spark Streaming : Perform Word-Count on Twitter Streaming Data using Spark.
+# Part 3
+
+Aim : Spark Streaming : Perform Word-Count on Twitter Streaming Data using Spark.
 
 * Twitter offers two APIs.
 * One search API that essentially allows us to retrieve tweets based on search terms. 
 * Twitter offers a live streaming API which allows to ingest tweets as they are emitted in the blogosphere.
-
 
 1. Here we are creating a Twitter developer account to get authorize the twitter data.
 
@@ -135,11 +142,13 @@ Spark Streaming : Perform Word-Count on Twitter Streaming Data using Spark.
 2. On successful account creating we will receive Access token, access secret, consumer key and consumer secret key to authorize the Twitter data.
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/twitter%20API%20key.png)
+
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/Twitter%20Secret%20keys.png)
 
 3. In the spark part we are creating a Streaming Context to stream the twitter data.
 4. Writing the logic for word count.
 5. Mentioning the awaitTermination function, so that the user can terminate the streaming word count process whenever required
+
 Input :
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/1.%20Twitter1.png)
