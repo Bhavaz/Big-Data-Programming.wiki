@@ -1,10 +1,10 @@
 # Team 2
 
-Name : Bhavaz Akula     (Task-2,3)                                          Class ID : 3
+Name : Bhavaz Akula     (Task-2,3)                                    Class ID : 3
 
-Name : Ahamed Raziuddin (Task-1)                                            Class ID : 15
+Name : Ahamed Raziuddin (Task-1)                                        Class ID : 15
 
-Name : Dinesh Kusam     (Task-4)                                            Class ID : 9
+Name : Dinesh Kusam     (Task-4)                                        Class ID : 9
 
 Name : Alex Acesnveil   (Task-3 logic)                                      Class ID : 2  
 
