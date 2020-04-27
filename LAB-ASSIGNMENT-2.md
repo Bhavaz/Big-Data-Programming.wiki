@@ -1,17 +1,17 @@
 Team 2
 Name : Bhavaz Akula                                               Class ID : 3
-Name: Ahamed Raziuddin                                            class ID : 15
+Name: Ahamed Raziuddin (Task-1)                                           class ID: 15
 
 Apache Spark is an open-source distributed general-purpose cluster-computing framework. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance. Originally developed at the University of California, Berkeley's AMPLab, the Spark codebase was later donated to the Apache Software Foundation, which has maintained it since.
 
-Part 1 : Finding Facebook common(mutual) friends.
+Part 1: Finding Facebook's common(mutual) friends.
 
 Importing the required packages.
 Creating a function to map friends to the users
-Removing the friends from the list, who are non-mutual in the list.
+Removing the friends from the list, who is non-mutual in the list.
 Sorting the list and storing it to a variable
 Feeding the input of text file with contents user and his friends.
-Splitting the line into profile and his friends.
+Splitting the line into the profile and his friends.
 
 # Aim: Implement the MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark. 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task-1/process.PNG)
