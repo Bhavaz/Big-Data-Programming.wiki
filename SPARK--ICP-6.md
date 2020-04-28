@@ -7,24 +7,24 @@ As we have used trip dataset in the last class, we are using the same dataset he
 
 Input:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/ip1.png)
 
 Output:
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op1.1.png)
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op1.2.png)
 
 ### Task2: Triangle Count.
 
 Computes the number of triangles passing through each vertex.
 Input:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/ip2.png)
 
 Output:
 
-
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op2.png)
 
 ### Task3: Shortest Path
 
@@ -32,12 +32,11 @@ Computes shortest paths to the given set of landmark vertices, where landmarks s
 
 Input:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/ip3.png)
 
 Output:
 
-
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op3.png)
 
 ### Task4: Page Rank Algorithm
 
@@ -45,12 +44,13 @@ Identify important vertices in a graph based on connections.
 
 Input:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/ip4.png)
 
 Output:
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op4.1.png)
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op4.2.png)
 
 ### Task5: Writing to a file.
 
@@ -58,12 +58,13 @@ Writing results to a parquet file.
 
 Input:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/ip5.png)
 
 Output:
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op5.1.png)
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op5.2.png)
 
 ## Bonus:
 
@@ -77,21 +78,23 @@ LPA is a standard community detection algorithm for graphs. It is inexpensive co
 
 Input:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/ip6.png)
 
 Output:
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op6.1.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op6.2.png)
 
 ### Task2: Apply BFS Algorithm.
 
 Input:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/ip7.png)
 
 Output:
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op7.png)
 
 
 References :
