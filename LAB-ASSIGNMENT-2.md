@@ -165,7 +165,9 @@ Output :
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/LAB2/DOCUMENTATION/Task3/6.%20Twitter-wc-op2.png)
 
-Task4: Spark Graphx Graph processing is an important aspect of analysis that applies to a lot of use cases. Fundamentally graph theory and processing are about defining relationships between different nodes and edges. Nodes or vertices are the units while edges define the relationships between nodes. This works great for social network analysis and running algorithms like PageRank to better understand and weigh relationships.
+## Task4: Spark Graphx 
+
+Graph processing is an important aspect of analysis that applies to a lot of use cases. Fundamentally graph theory and processing are about defining relationships between different nodes and edges. Nodes or vertices are the units while edges define the relationships between nodes. This works great for social network analysis and running algorithms like PageRank to better understand and weigh relationships.
 
 Some business use cases include looking at central people in social networks (identifying who is most popular in a group of friends), ranking the importance of papers in bibliographic networks (which papers are most referenced), and of course ranking web pages.
 
