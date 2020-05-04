@@ -12,7 +12,7 @@ Installation Requirements
 Pyspark is chosen with 2.1.0.
 Challenges
 Classification
-DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/adult.data
+DataSet: 
 
 Recommendations for classification algorithms :
 Several attempts has been made to use the column with >50K and <50K as labels, but the performance has been really low. which suggests the correlation matrix between the classes has not been particularly good. However, on comparison with age, the results have improved. However, Random Forest has been better performing in comparison with others. Apparantly, the whole performance is not so great.
