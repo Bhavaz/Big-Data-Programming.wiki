@@ -2,41 +2,48 @@
 
 ## Machine Learning Library (MLlib)
 
-MLlib is Spark’s scalable machine learning library consisting of common learning algorithms and utilities, including classification, regression, clustering, collaborative filtering, dimensionality reduction, as well as underlying optimization primitives
+* MLlib is Spark’s scalable machine learning library consisting of common learning algorithms and utilities, including classification, regression, clustering, collaborative filtering, dimensionality reduction, as well as underlying optimization primitives
 
-As organizations create more diverse and more user-focused data products and services, there is a growing need for machine learning, which can be used to develop personalizations, recommendations, and predictive insights. Traditionally, data scientists are able to solve these problems using familiar and popular tools such as R and Python. But as organizations amass greater volumes and greater varieties of data, data scientists are spending a majority of their time supporting their infrastructure instead of building the models to solve their data problems.
+* As organizations create more diverse and more user-focused data products and services, there is a growing need for machine learning, which can be used to develop personalizations, recommendations, and predictive insights. Traditionally, data scientists are able to solve these problems using familiar and popular tools such as R and Python. But as organizations amass greater volumes and greater varieties of data, data scientists are spending a majority of their time supporting their infrastructure instead of building the models to solve their data problems.
 
-To help solve this problem, Spark provides a general machine learning library -- MLlib -- that is designed for simplicity, scalability, and easy integration with other tools. With the scalability, language compatibility, and speed of Spark, data scientists can solve and iterate through their data problems faster
+* To help solve this problem, Spark provides a general machine learning library -- MLlib -- that is designed for simplicity, scalability, and easy integration with other tools. With the scalability, language compatibility, and speed of Spark, data scientists can solve and iterate through their data problems faster
 
-Installation Requirements
-Pyspark is chosen with 2.1.0.
-Challenges
-Classification
-DataSet: 
+* Installation Requirements : Pyspark is chosen with 2.1.0.
 
-Recommendations for classification algorithms :
-Several attempts has been made to use the column with >50K and <50K as labels, but the performance has been really low. which suggests the correlation matrix between the classes has not been particularly good. However, on comparison with age, the results have improved. However, Random Forest has been better performing in comparison with others. Apparantly, the whole performance is not so great.
+* Challenges
+
+
+1. Classification
+
+DataSet: https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/SOURCE%20/datasets/adult.data
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/adult.data.png)
+
+* Recommendations for classification algorithms :
+
+Several attempts has been made to use the column with >50K and <50K as labels, but the performance has been really low. which suggests the correlation matrix between the classes has not been particularly good. However, on comparison with age, the results have improved. However, Random Forest has been better performing in comparison with others. Apparently, the whole performance is not so great.
 Features thought would be better suited are :
 level of education
 hours spent for week
 
 Naive Bayes
-Accuracy: 0.0010407756491778697
-Precision: 0.006406282289729283
-Recall: 0.006406282289729283
-F-measure: 0.006406282289729283
-
-Random Forest
-Accuracy: 0.03144706164299516
-Precision: 0.04956581879658803
-Recall: 0.04956581879658803
-F-measure: 0.04956581879658803
+Accuracy: 0.0010357824733834052
+Precision: 0.00749467071935157
+Recall: 0.007497467071935157
+F-measure: 0.007497467071935157
 
 Decision Tree
-Accuracy: 0.02793799032988546
-Precision: 0.04897119341563786
-Recall: 0.04897119341563786
-F-measure: 0.04897119341563786
+Accuracy: 0.031097722914741607
+Precision: 0.05311393459695897
+Recall: 0.05311393459695897
+F-measure: 0.05311393459695897
+
+Random Forest
+Accuracy: 0.026348217075756374
+Precision: 0.04772117962466488
+Recall: 0.04772117962466488
+F-measure: 0.04772117962466488
+
 
 Naïve Bayes
 
@@ -47,6 +54,8 @@ In a classification problem, our hypothesis (h) may be the class to assign for a
 One of the easiest ways of selecting the most probable hypothesis given the data that we have that we can use as our prior knowledge about the problem. Bayes’ Theorem provides a way that we can calculate the probability of a hypothesis given our prior knowledge. Bayes’ Theorem is stated as: P(h|d) = (P(d|h) * P(h)) / P(d)
 
 Code
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/1.png)
 
 Results
 
@@ -59,6 +68,8 @@ Decision trees are commonly used in operations research, specifically in decisio
 
 Code
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/2.png)
+
 Results
 
 
@@ -68,13 +79,18 @@ Random Forest
 Random forests or random decision forests are an ensemble learning method for classification, regression and other tasks that operates by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes (classification) or mean prediction (regression) of the individual trees.[1][2] Random decision forests correct for decision trees' habit of overfitting to their training set
 
 Code
- Results
+
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/3.png)
+
+Results
 
 
 Clustering
+
 DataSet: 
 
 Recommendations
+
 features taken into consideration:
 to identify diabetes, from the record available, I think below are the right set of features that we can use to train the model.
 
@@ -102,11 +118,15 @@ k-means clustering is a method of vector quantification, originally from signal 
 
 Code
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/4.png)
+
 Results
 
 
 Regression
+
 DataSet: 
+
 Recommendations
 Features selected for observing the model performance or prediction:
 
@@ -129,7 +149,7 @@ In statistics, linear regression is a linear approach to modeling the relationsh
 
 Code
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/5.png) 
 
 Results
 
@@ -141,7 +161,7 @@ Logistic regression is a statistical model that in its basic form uses a logisti
 
 Code
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/6.png)
 
 Results
 
