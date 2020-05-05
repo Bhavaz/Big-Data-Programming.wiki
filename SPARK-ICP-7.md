@@ -72,7 +72,7 @@ Code
 
 
 Clustering
-DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/dataset_diabetes/diabetic_data.csv
+DataSet: 
 
 Recommendations
 features taken into consideration:
@@ -106,8 +106,7 @@ Results
 
 
 Regression
-DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/imports-85.data
-
+DataSet: 
 Recommendations
 Features selected for observing the model performance or prediction:
 
@@ -130,7 +129,10 @@ In statistics, linear regression is a linear approach to modeling the relationsh
 
 Code
 
+
+
 Results
+
 
 
 Logistic Regression
@@ -139,10 +141,16 @@ Logistic regression is a statistical model that in its basic form uses a logisti
 
 Code
 
+
+
 Results
 
 
-Reference
+
+# Reference
+
 https://spark.apache.org/docs/2.1.0/ml-guide.html
-Limitations
+
+# Limitations
+
 Spark currently only supports up to 4096 features through its GeneralizedLinearRegression interface
