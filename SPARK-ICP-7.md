@@ -45,7 +45,7 @@ Recall: 0.04772117962466488
 F-measure: 0.04772117962466488
 
 
-Naïve Bayes
+### Naïve Bayes : 
 
 In machine learning we are often interested in selecting the best hypothesis (h) given data (d).
 
@@ -57,8 +57,11 @@ Code
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/1.png)
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/1.1.png)
+
 Results
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/op1.png)
 
 Decision Tree
 
@@ -72,7 +75,7 @@ Code
 
 Results
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/op2.png)
 
 Random Forest
 
@@ -84,8 +87,9 @@ Code
 
 Results
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/op3.png)
 
-Clustering
+2. Clustering
 
 DataSet: 
 
@@ -122,6 +126,7 @@ Code
 
 Results
 
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/op4.png)
 
 Regression
 
@@ -153,7 +158,7 @@ Code
 
 Results
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/op5.png)
 
 Logistic Regression
 
@@ -165,7 +170,7 @@ Code
 
 Results
 
-
+![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP7/DOCUMENTATION/op6.png)
 
 # Reference
 
