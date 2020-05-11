@@ -19,7 +19,9 @@ Required dependency Graphx, GraphFrame
 Issues encountered with version of the Scala being that graph frame has got compatibility issues
 Graphframe requires resolver group to resolve the required dependency.
 
-### Challenges:
+# Challenges:
+
+1. Import data
 
 Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
 
@@ -33,7 +35,7 @@ Output:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op1.2.png)
 
-### Triangle Count
+2. Triangle Count
 
 every vertices would be listed for neighbor vertices based on connected edges.
 loop through each of the neighbor vertices and find its neighbor vertex.
@@ -47,7 +49,7 @@ Output:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op2.png)
 
-### Find Shortest Paths w.r.t. Landmarks
+3. Find Shortest Paths w.r.t. Landmarks
 
 shortest path algoritms are usually greedy in nature. at the first step calculate the distance between current node to next node.
 move the pointer with weight added to all neighbor nodes. keep doing the same until the result node is arrived.
@@ -61,7 +63,7 @@ Output:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op3.png)
 
-### Apply Page Rank algorithm on the dataset.
+4. Apply Page Rank algorithm on the dataset.
 
 Algorithm:
 Initialize each page’s rank to 1.0.
@@ -78,7 +80,7 @@ Output:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op4.2.png)
 
-### Save graphs generated to a file.
+5. Save graphs generated to a file.
 
 Input:
 
@@ -95,7 +97,7 @@ Output:
 
 # Bonus:
 
-### Apply Label Propagation Algorithm
+1. Apply Label Propagation Algorithm
 
 It is a semi-supervised algorithm that assigns labels to previously unlabeled data points. That is what we call as Label Propagation. Initially, a (generally small) subset of the data points has labels. Afterwards, those labels propagate to further unlabeled points throughout the algorithm.
 
@@ -109,7 +111,7 @@ Output:
 
 ![](https://github.com/Bhavaz/Big-Data-Programming/blob/master/SICP6/DOCUMENTATION/op6.2.png)
 
-### Apply BFS algorithm
+2. Apply BFS algorithm
 
 algorithm:
 Breadth first search is that, from the root node, visit all the neighbor nodes first, before moving to the next layer of nodes. this is graph traversal technique. There is also another possibility of the search as depth first search.
